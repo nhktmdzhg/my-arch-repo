@@ -185,8 +185,8 @@ _minor=7
 #_minorc=$((_minor+1))
 #_rcver=rc8
 pkgver=${_major}.${_minor}
-_tagrel=1
-pkgrel=1
+_tagrel=2
+pkgrel=2
 _srcname=cachyos-${_major}.${_minor}-${_tagrel}
 pkgdesc='Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love.'
 _kernver="$pkgver-$pkgrel"
@@ -873,7 +873,7 @@ for _p in "${pkgname[@]}"; do
     }"
 done
 
-b2sums=('753e7dfbac8d30aa4d966bdca0a9a8fa1f15c9916a580420a6de03ee606539b365a8b5af7a08d2e7106b8be0486ac7bd18f268ae70bfd92e9bd55010a1c7e796'
+b2sums=('419c407abe8f7c67e4aac300cef906a421addc873c760724d7a2a6306af5be3d3a34e9b6f8fb54a8dcd494fa347112e50debdd92c43f87694ce256845c414e17'
         'SKIP'
         'c0197449ff59caa9884262b0e18921fa8899e65db701615580dd309e314a9c892b1f8d5fe4be21743ce3fc2faeddc85a205a9082d677e29eb84a90cef6070092'
         'c992567bd7dd8553432be496ffa1c17e2f5ebe9c7edb51945cf977e1b742dd6517c210d8843bb82744ca705efd07f8027cd7dde41b50215ebd707a34aa81462e'
