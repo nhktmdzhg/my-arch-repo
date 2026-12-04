@@ -1,7 +1,7 @@
 pkgbase = linux-nanoka
 	pkgdesc = Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love.
 	pkgver = 7.3.7
-	pkgrel = 3
+	pkgrel = 4
 	url = https://github.com/CachyOS/linux-cachyos
 	arch = x86_64
 	license = GPL-2.0-only
@@ -66,7 +66,7 @@ pkgname = linux-nanoka
 	provides = NTSYNC-MODULE
 	provides = VHBA-MODULE
 	provides = ADIOS-MODULE
-	provides = linux-cachyos-lto=7.3.7-3
+	provides = linux-cachyos-lto=7.3.7-4
 	replaces = linux-cachyos-lto
 
 pkgname = linux-nanoka-headers
@@ -86,13 +86,13 @@ pkgname = linux-nanoka-headers
 	depends = lld
 	depends = pahole>=1:1.32-2
 	provides = LINUX-HEADERS
-	provides = linux-cachyos-lto-headers=7.3.7-3
+	provides = linux-cachyos-lto-headers=7.3.7-4
 	replaces = linux-cachyos-lto-headers
 
 pkgname = linux-nanoka-nvidia-open
 	pkgdesc = nvidia open modules of 620.85.02 driver for the linux-nanoka kernel
 	license = MIT AND GPL-2.0-only
-	depends = linux-nanoka=7.3.7-3
+	depends = linux-nanoka=7.3.7-4
 	depends = nvidia-utils=620.85.02
 	depends = libglvnd
 	provides = NVIDIA-MODULE
@@ -102,4 +102,4 @@ pkgname = linux-nanoka-nvidia-open
 pkgname = linux-nanoka-r8125
 	pkgdesc = r8125 modules for the linux-nanoka kernel
 	license = GPL-2.0-only
-	depends = linux-nanoka=7.3.7-3
+	depends = linux-nanoka=7.3.7-4
