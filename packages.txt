@@ -68,3 +68,4 @@ xlibre-input-libinput
 local:linux-nanoka
 local:mcontrolcenter-git
 local:opendoas-cpp-git
+local:rscode
