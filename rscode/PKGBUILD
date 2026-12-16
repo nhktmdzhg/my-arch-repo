@@ -71,7 +71,7 @@ makedepends=(
     'zig'
     'zstd'
 )
-options=('!strip' '!debug')
+options=('!strip' '!debug' '!lto')
 
 _vscodever="${pkgver%.*}"
 case "$CARCH" in

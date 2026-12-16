@@ -68,6 +68,7 @@ pkgbase = rscode
 	depends = zstd
 	options = !strip
 	options = !debug
+	options = !lto
 	source = rscode::git+https://github.com/rokartur/rscode.git#tag=v1.151.0.1
 	source = upstream::git+https://github.com/microsoft/vscode.git#tag=1.151.0
 	sha256sums = SKIP
