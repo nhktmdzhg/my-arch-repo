@@ -43,6 +43,8 @@ pyrefly
 rate-mirrors
 rhythmbox-plugin-tray-icon
 ripdrag
+rscode
+rscode-marketplace
 rustdesk
 scx-manager
 snapper-rollback
@@ -68,5 +70,3 @@ xlibre-input-libinput
 local:linux-nanoka
 local:mcontrolcenter-git
 local:opendoas-cpp-git
-local:rscode
-local:rscode-marketplace
