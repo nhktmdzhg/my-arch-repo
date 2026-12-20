@@ -1,7 +1,7 @@
 pkgbase = linux-nanoka
-	pkgdesc = Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love.
-	pkgver = 7.3.9
-	pkgrel = 2
+	pkgdesc = Linux EEVDF + LTO + AutoFDO Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love.
+	pkgver = 7.3.10
+	pkgrel = 1
 	url = https://github.com/CachyOS/linux-cachyos
 	arch = x86_64
 	license = GPL-2.0-only
@@ -31,8 +31,8 @@ pkgbase = linux-nanoka
 	options = !strip
 	options = !debug
 	options = !lto
-	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.3.9-1/cachyos-7.3.9-1.tar.gz
-	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.3.9-1/cachyos-7.3.9-1.tar.gz.asc
+	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.3.10-1/cachyos-7.3.10-1.tar.gz
+	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.3.10-1/cachyos-7.3.10-1.tar.gz.asc
 	source = config
 	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/dkms-clang.patch
 	source = https://download.nvidia.com/XFree86/NVIDIA-kernel-module-source/NVIDIA-kernel-module-source-620.85.02.tar.xz
@@ -43,7 +43,7 @@ pkgbase = linux-nanoka
 	validpgpkeys = E18447AC260021D31F3FF6C4C8A2A4774B8B63C4
 	validpgpkeys = E8B9AA39F054E30E8290D492C3C4820857F654FE
 	validpgpkeys = FA8F4EED8E0A3C02E087A18E886DC30D41BCA90F
-	b2sums = dd6d5bf09ed0edafd56b8a4421aa9c431e3d169bb3701ad377240edc674ae49b3a92df396a3a2f4b791fbafb6391aeb62f488054285e7910d0c93e75531e214d
+	b2sums = 2b3b4456bee9b7d19fc05727e32f87cdd0fc2a13bea7101ada416947a0e44ecf7d1c5ce1034fce02a51555178cc70ea61c37949e1f5f32c75b1fefc5542fdc14
 	b2sums = SKIP
 	b2sums = c0197449ff59caa9884262b0e18921fa8899e65db701615580dd309e314a9c892b1f8d5fe4be21743ce3fc2faeddc85a205a9082d677e29eb84a90cef6070092
 	b2sums = c992567bd7dd8553432be496ffa1c17e2f5ebe9c7edb51945cf977e1b742dd6517c210d8843bb82744ca705efd07f8027cd7dde41b50215ebd707a34aa81462e
@@ -54,7 +54,7 @@ pkgbase = linux-nanoka
 	b2sums = SKIP
 
 pkgname = linux-nanoka
-	pkgdesc = The Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love. kernel and modules
+	pkgdesc = The Linux EEVDF + LTO + AutoFDO Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love. kernel and modules
 	depends = coreutils
 	depends = kmod
 	depends = initramfs
@@ -69,11 +69,11 @@ pkgname = linux-nanoka
 	provides = NTSYNC-MODULE
 	provides = VHBA-MODULE
 	provides = ADIOS-MODULE
-	provides = linux-cachyos-lto=7.3.9-2
+	provides = linux-cachyos-lto=7.3.10-1
 	replaces = linux-cachyos-lto
 
 pkgname = linux-nanoka-headers
-	pkgdesc = Headers and scripts for building modules for the Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love. kernel
+	pkgdesc = Headers and scripts for building modules for the Linux EEVDF + LTO + AutoFDO Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love. kernel
 	depends = binutils
 	depends = glibc
 	depends = libelf
@@ -89,13 +89,13 @@ pkgname = linux-nanoka-headers
 	depends = lld
 	depends = pahole>=1:1.32-2
 	provides = LINUX-HEADERS
-	provides = linux-cachyos-lto-headers=7.3.9-2
+	provides = linux-cachyos-lto-headers=7.3.10-1
 	replaces = linux-cachyos-lto-headers
 
 pkgname = linux-nanoka-nvidia-open
 	pkgdesc = nvidia open modules of 620.85.02 driver for the linux-nanoka kernel
 	license = MIT AND GPL-2.0-only
-	depends = linux-nanoka=7.3.9-2
+	depends = linux-nanoka=7.3.10-1
 	depends = nvidia-utils=620.85.02
 	depends = libglvnd
 	provides = NVIDIA-MODULE
@@ -105,4 +105,4 @@ pkgname = linux-nanoka-nvidia-open
 pkgname = linux-nanoka-r8125
 	pkgdesc = r8125 modules for the linux-nanoka kernel
 	license = GPL-2.0-only
-	depends = linux-nanoka=7.3.9-2
+	depends = linux-nanoka=7.3.10-1
