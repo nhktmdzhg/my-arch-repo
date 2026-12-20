@@ -6,12 +6,10 @@ awesome-luajit-git
 beautyline
 catppuccin-fcitx5-git
 catppuccin-obs-theme-git
-catppuccin-whiskers-bin
 coccoc-browser-stable
 deckcraft
 electron22-bin
 elyprismlauncher
-equibop
 equicord-openasar
 fcitx5-lotus-git
 filmcraft
@@ -30,8 +28,6 @@ nvidia-utils
 obs-pipewire-audio-capture
 omp-bun
 onlyoffice
-osu-lazer-bin
-osu-mime
 pacman
 paru
 pdfcraft
