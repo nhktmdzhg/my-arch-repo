@@ -1,6 +1,6 @@
 pkgbase = linux-nanoka
 	pkgdesc = Linux EEVDF + LTO + AutoFDO Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love.
-	pkgver = 7.3.10
+	pkgver = 7.4.0
 	pkgrel = 3
 	url = https://github.com/CachyOS/linux-cachyos
 	arch = x86_64
@@ -30,14 +30,14 @@ pkgbase = linux-nanoka
 	options = !strip
 	options = !debug
 	options = !lto
-	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.3.10-3/cachyos-7.3.10-3.tar.gz
-	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.3.10-3/cachyos-7.3.10-3.tar.gz.asc
+	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.4.0-3/cachyos-7.4.0-3.tar.gz
+	source = https://github.com/CachyOS/linux/releases/download/cachyos-7.4.0-3/cachyos-7.4.0-3.tar.gz.asc
 	source = config
-	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/dkms-clang.patch
+	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.4/misc/dkms-clang.patch
 	source = https://download.nvidia.com/XFree86/NVIDIA-kernel-module-source/NVIDIA-kernel-module-source-620.85.02.tar.xz
-	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/nvidia/0001-fix-dsc-correct-RC-parameter-tables-to-match-VESA-DS.patch
-	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/nvidia/0002-fix-dp-add-Bigscreen-Beyond-VR-headset-to-WAR-databa.patch
-	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/nvidia/0006-fix-rmapi-insert-DMA-mapping-before-DevMemoryTable-e.patch
+	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.4/misc/nvidia/0001-fix-dsc-correct-RC-parameter-tables-to-match-VESA-DS.patch
+	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.4/misc/nvidia/0002-fix-dp-add-Bigscreen-Beyond-VR-headset-to-WAR-databa.patch
+	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.4/misc/nvidia/0006-fix-rmapi-insert-DMA-mapping-before-DevMemoryTable-e.patch
 	source = git+https://github.com/aravance/r8125.git
 	validpgpkeys = E18447AC260021D31F3FF6C4C8A2A4774B8B63C4
 	validpgpkeys = E8B9AA39F054E30E8290D492C3C4820857F654FE
@@ -68,7 +68,7 @@ pkgname = linux-nanoka
 	provides = NTSYNC-MODULE
 	provides = VHBA-MODULE
 	provides = ADIOS-MODULE
-	provides = linux-cachyos-lto=7.3.10-3
+	provides = linux-cachyos-lto=7.4.0-3
 	replaces = linux-cachyos-lto
 
 pkgname = linux-nanoka-headers
@@ -86,15 +86,14 @@ pkgname = linux-nanoka-headers
 	depends = clang
 	depends = llvm
 	depends = lld
-	depends = pahole>=1:1.32-2
 	provides = LINUX-HEADERS
-	provides = linux-cachyos-lto-headers=7.3.10-3
+	provides = linux-cachyos-lto-headers=7.4.0-3
 	replaces = linux-cachyos-lto-headers
 
 pkgname = linux-nanoka-nvidia-open
 	pkgdesc = nvidia open modules of 620.85.02 driver for the linux-nanoka kernel
 	license = MIT AND GPL-2.0-only
-	depends = linux-nanoka=7.3.10-3
+	depends = linux-nanoka=7.4.0-3
 	depends = nvidia-utils=620.85.02
 	depends = libglvnd
 	provides = NVIDIA-MODULE
@@ -104,4 +103,4 @@ pkgname = linux-nanoka-nvidia-open
 pkgname = linux-nanoka-r8125
 	pkgdesc = r8125 modules for the linux-nanoka kernel
 	license = GPL-2.0-only
-	depends = linux-nanoka=7.3.10-3
+	depends = linux-nanoka=7.4.0-3
