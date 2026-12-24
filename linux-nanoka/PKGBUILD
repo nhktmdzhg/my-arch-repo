@@ -184,8 +184,8 @@ _minor=10
 #_minorc=$((_minor+1))
 #_rcver=rc8
 pkgver=${_major}.${_minor}
-_tagrel=1
-pkgrel=1
+_tagrel=3
+pkgrel=3
 _srcname=cachyos-${_major}.${_minor}-${_tagrel}
 pkgdesc='Linux EEVDF + LTO + AutoFDO Cachy Sauce Kernel by CachyOS with other patches and improvements. Build by Nanoka with love.'
 _kernver="$pkgver-$pkgrel"
@@ -234,9 +234,7 @@ validpgpkeys=(
 
 # LLVM makedepends
 if _is_lto_kernel; then
-    # pahole needs the --lang_exclude fix for merged LTO CUs to generate
-    # BTF for Rust modules
-    makedepends+=(clang llvm lld 'pahole>=1:1.32-2')
+    makedepends+=(clang llvm lld)
     source+=("${_patchsource}/misc/dkms-clang.patch")
     BUILD_FLAGS=(
         CC=clang
@@ -888,7 +886,7 @@ for _p in "${pkgname[@]}"; do
     }"
 done
 
-b2sums=('2b3b4456bee9b7d19fc05727e32f87cdd0fc2a13bea7101ada416947a0e44ecf7d1c5ce1034fce02a51555178cc70ea61c37949e1f5f32c75b1fefc5542fdc14'
+b2sums=('1c1fd757e0d0167a1e81e61e70db7164afa653f4cf965f9c1f379c4b06312659bdd95b1d85e0643b5dc67b72607025f640d62d5191245490b1fe1f5eb5bef188'
         'SKIP'
         'c0197449ff59caa9884262b0e18921fa8899e65db701615580dd309e314a9c892b1f8d5fe4be21743ce3fc2faeddc85a205a9082d677e29eb84a90cef6070092'
         'c992567bd7dd8553432be496ffa1c17e2f5ebe9c7edb51945cf977e1b742dd6517c210d8843bb82744ca705efd07f8027cd7dde41b50215ebd707a34aa81462e'
