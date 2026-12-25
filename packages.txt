@@ -8,6 +8,7 @@ catppuccin-fcitx5-git
 catppuccin-obs-theme-git
 coccoc-browser-stable
 deckcraft
+ecode
 electron22-bin
 elyprismlauncher
 equicord-openasar
