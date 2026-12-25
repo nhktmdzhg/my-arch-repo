@@ -60,6 +60,7 @@ zalo-for-linux-git
 # Xlibre packages
 xlibre-xserver
 xlibre-input-libinput
+xlibre-video-amdgpu
 
 #####
 # Local packages
