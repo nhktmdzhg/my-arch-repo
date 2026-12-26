@@ -34,7 +34,6 @@ paru
 pdfcraft
 physlock
 picom-nhktmdzhg-git
-pvpn-go
 pwvucontrol
 pyrefly
 rate-mirrors
@@ -42,9 +41,7 @@ rhythmbox-plugin-tray-icon
 ripdrag
 rscode
 rscode-marketplace
-rustdesk
 scx-manager
-snapper-rollback
 soundcraft
 ttf-ms-win11-base
 ttf-vietnamese-tcvn3
