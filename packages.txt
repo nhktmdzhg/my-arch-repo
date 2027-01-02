@@ -10,7 +10,6 @@ coccoc-browser-stable
 deckcraft
 ecode
 electron22-bin
-elyprismlauncher
 equicord-openasar
 fcitx5-lotus-git
 filmcraft
@@ -34,6 +33,7 @@ paru
 pdfcraft
 physlock
 picom-nhktmdzhg-git
+pineconemc
 pwvucontrol
 pyrefly
 rate-mirrors
